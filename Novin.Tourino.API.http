@@ -1,0 +1,6 @@
+@Novin.Tourino.API_HostAddress = http://localhost:5027
+
+GET {{Novin.Tourino.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
